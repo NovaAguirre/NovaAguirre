@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey all, I'm NovaAguirre 🔥
 
-<!--
-**NovaAguirre/NovaAguirre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Optimizing for simplicity
 
-Here are some ideas to get you started:
+### Curious about
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- CLI design
+- clean code
+
+### Who am I
+
+- ⚡ Never far from reading papers
+- 🔭 Currently building a small CLI tool
+
+### Off-screen
+
+- Loves trail running and fermentation
+- Usually outside when the weather cooperates
+
+### These days
+
+- 📚 Learning Swift and C++
+- 📍 Around Timisoara Romania
